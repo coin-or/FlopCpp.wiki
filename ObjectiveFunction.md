@@ -1,0 +1,1 @@
+In FlopC++, there is no explicit entity called _objective function_. There are a couple of ways to initialize the objective funtion which are discussed in the section ModelStatements.
